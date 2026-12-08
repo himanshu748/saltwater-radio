@@ -25,3 +25,15 @@
 - [ ] Build /behind-the-scenes page for BTS category.
 - [ ] Record gameplay video (needed for submission).
 - [ ] Publish to Vercel, submit on submit.chromaawards.com.
+
+## STATUS 2026-12-08 (post-build)
+- Published: https://saltradio-gdgmeorv.manus.space (public, verified art/audio load).
+- GitHub repo: https://github.com/himanshu748/saltwater-radio (pushed, remote "github").
+- Gameplay video: client/public/saltwater-radio-gameplay.mp4 (1:51, captioned, VO+score).
+- Thumbnail: /home/ubuntu/saltradio/thumbnail-saltwater-radio.jpg (1280x720).
+- Chroma draft: https://submit.chromaawards.com/submit/5?id=a528bac6-7629-4754-9535-658e7bc301d6
+  Game > Interactive Narrative, PG-13, English, 00:10, trailer = mp4 URL (accepted), playable = manus.space.
+  No sponsor tool tags (no Manus entry in list). Distribution opt-ins skipped. 30 hrs, $0.
+  Blocker: thumbnail upload (hidden file input); workaround = base64 File in console.
+  Checkboxes on review page still to accept + Submit Project.
+- Vercel: MCP auth still "waiting" (user card) — deploy pending user authorization.
